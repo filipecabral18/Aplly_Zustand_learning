@@ -12,7 +12,7 @@ export default function Product({ product, addToCart }: ProductProps) {
 			<h2 className='text-lg font-semibold'>{product.name}</h2>
 			<p className='text-gray-600'>R$ {product.price}</p>
 			<Button onClick={() => addToCart(product)} className='mt-2'>
-				Add to cart
+				Adicionar ao carrinho
 			</Button>
 		</div>
 	)

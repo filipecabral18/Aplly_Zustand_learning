@@ -1,5 +1,6 @@
 import { ShoppingCart } from 'lucide-react'
 import type { ProductType } from '../App'
+import { Button } from './ui/button'
 
 type CartProps = {
 	cart: ProductType[]
@@ -8,12 +9,12 @@ type CartProps = {
 
 export default function Cart({ cart, setIsCartOpen }: CartProps) {
 	return (
-		<button
+		<Button
 			onClick={() => setIsCartOpen(true)}
-			className='flex items-center gap-2 border rounded-lg px-3 py-1 hover:bg-gray-100 transition'
+			className='flex items-center gap-2 border rounded-lg px-3 py-1'
 		>
 			<ShoppingCart />
 			<span>{cart.length} items</span>
-		</button>
+		</Button>
 	)
 }
